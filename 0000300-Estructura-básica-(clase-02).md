@@ -15,8 +15,21 @@ Los títulos son los encabezados. Tienen 6 niveles:
 ## Etiquetas de sección
 Para agrupar el contenido en secciones para darle una mejor estructura
 
-&lt;header&gt;Cabecera. Aquí va el logo del negocio, la barra de navegación...&lt;/header&gt;
+**&lt;header&gt;Cabecera. Aquí va el logo del negocio, la barra de navegación...&lt;/header&gt;**
 
-&lt;main&gt;Es el contenido de la página web&lt;/main&gt;
+&lt;nav&gt;Menú de navegación&lt;/nav&gt;
 
-&lt;footer&gt;Datos de importancia relativa. Es como el pie de página de un documento de word&lt;/footer&gt;
+&lt;aside&gt;Información relacionada pero que no es la principal&lt;/aside&gt;
+
+**&lt;main&gt;Es el contenido principal de la página web&lt;/main&gt;**
+
+**&lt;footer&gt;Datos de importancia relativa. Es como el pie de página de un documento de word&lt;/footer&gt;**
+
+
+***
+Dentro del main
+
+&lt;article&gt; Unidad independiente de contenido. Artículos. &lt;/article&gt;
+
+&lt;section&gt; Divisiones internas del mismo contenido &lt;/section&gt;
+***
