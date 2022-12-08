@@ -4,10 +4,10 @@ Hojas de Estilo en Cascada (del inglés Cascading Style Sheets) o CSS es el leng
 
 ## Conectar HTML y CSS
 
-- <link rel="stylesheet" href="">
-- <style></style>
-- atributo "style"
-- @import url()
+- `<link rel="stylesheet" href="">`
+- `<style></style>`
+- `atributo "style"`
+- `@import url()`
 
 ## Sintáxis
 
@@ -65,21 +65,51 @@ h1 {
 - Case sensitive
 
 ## 4. Selectores simples: etiqueta
+Su finalidad es "normalizar" o sobrescribir los estilos predeterminados de cada navegador.
+
+Seleccionan las etiquetas de los documentos HTML, como podrían ser h1, p, span, div, entre otros. Por ejemplo:
+~~~
+h1{...}
+span{...}
+div{...}
+ul{...}
+~~~
+Con este tipo de selector, se seleccionaran absolutamente todas las etiquetas HTML de ese tipo.
 
 ## 5. Selectores simples: clases
 
-No pueden comenzar por número
+A diferencia de los selectores de etiqueta, permiten seleccionar exclusivamente a un elemento al cual se le aplicarán los estilos.
 
-Pueden comenzar con guiones o guiones bajos
+Este tipo de selector se indica de un . seguido por el nombre de la clase. Por ejemplo:
+~~~
+.title{
+	color: blue;
+	font-size: 3em;
+}
 
-Puedes usar emojis
+.description{
+	color: red;
+}
+~~~
+**Recomendaciones: **
+* No pueden comenzar con números
+* Pueden comenzar con - o _
+* Pueden incluir :, por ejemplo: title:first
+* Puedes usar emojis
 
-## 6. Selectores simples: Id
+## 6. Selectores simples: Id = Identificador
 
-No pueden comenzar por número
+Seleccionan elementos en el HTML tomando como referencia al atributo id. Estos atributos son únicos, por lo cual los estilos aplicados a ellos también lo son.
 
-Pueden comenzar con guiones o guiones bajos
-
-Puedes usar emojis
+Este tipo de selector se indica de un # seguido por el nombre del identificador. Por ejemplo:
+~~~
+#main-title{
+	background: pink;
+}
+~~~
+**¿Por qué no usar selector Id?**
+* Son utilizadas por HTML para crear anclas.
+* Son selectores para trabajar elementos del DOM con JavaScript.
+* Tienen una alta especificidad, lo que complica si quieres cambiar el estilo.
 
 
