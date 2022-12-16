@@ -20,7 +20,5 @@ Para más información:
 
 [Referencia de CSS de Sitepoint](https://reference.sitepoint.com/css): Mi sitio preferido para consultar y buscar propiedades y cómo utilizarlas.
 
-[CSS Zen Garden](https://www.csszengarden.com/): el famosísimo sitio de demostración de las posibilidades de CSS que cuenta con muchísimo diseños para dar ideas, algunos son espectaculares.
-
 [La página de la W3C sobre CSS](https://www.w3.org/Style/CSS/): La página oficial de CSS, es decir, del organismo de normalización responsable del estándar.
 
