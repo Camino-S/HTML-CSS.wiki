@@ -177,4 +177,62 @@ Este tipo de selector se indica de un # seguido por el nombre del identificador.
 * Son selectores para trabajar elementos del DOM con JavaScript.
 * Tienen una alta especificidad, lo que complica si quieres cambiar el estilo.
 
+# Propiedades básicas
 
+1. Maquetación básica
+
+[width](https://librosweb.es/referencia/css/width.html): Ancho de un elemento.
+
+[height](https://librosweb.es/referencia/css/height.html): Alto de un elemento.
+
+[vertical-align](https://librosweb.es/referencia/css/vertical-align.html): Alineamiento vertical dentro de un elemento.
+
+[margin](https://librosweb.es/referencia/css/margin.html): Espacio que se añade entre el elemento y sus vecinos. Se puede diferencia por lado (arriba, abajo, izquierda, derecha).
+
+[padding](https://librosweb.es/referencia/css/padding.html): Relleno interior que se añade en los bordes del A diferencia de margin, cuenta para el tamaño del elemento.
+
+[float](https://librosweb.es/referencia/css/float.html): Mueve el elemento todo lo posible hacia el lado indicado. Esta propiedad se usa en el [posicionamiento flotante](https://librosweb.es/css/capitulo_5/posicionamiento_flotante.html) de CSS. El tema del [posicionamiento](https://www.ciudadano2cero.com/long-tail-seo-blog/) en CSS no es trivial y conviene estudiar [cómo funciona](https://librosweb.es/css/capitulo_5.html) antes de usar esta propiedad.
+
+2. Fuentes y texto
+
+[font-family](https://librosweb.es/referencia/css/font-family.html): Tipo de letra
+
+[font-size](https://librosweb.es/referencia/css/font-size.html): Tamaño de letra
+
+[font-weight](https://librosweb.es/referencia/css/font-weight.html): Peso (normal, negrita, …)
+
+[font-style](https://librosweb.es/referencia/css/font-style.html): Estilo (normal, cursiva, …)
+
+[text-decoration](https://librosweb.es/referencia/css/text-decoration.html): “Decoraciones” como subrayado, tachado, etc.
+
+[text-align](https://librosweb.es/referencia/css/text-align.html): Alineación del texto (izquierda, derecha, etc.)
+
+[text-transform](https://librosweb.es/referencia/css/text-transform.html): Mostrar un texto en mayúsculas, minúsculas o la primera letra de cada palabra en mayúsculas.
+
+3. Color y fondos
+
+[color](https://librosweb.es/referencia/css/color.html): Color del elemento. Se puede especificar en diferentes formatos como palabras predefinidas (red, green, etc.) RGB o como valor hexadecimal.
+
+[background-color](https://librosweb.es/referencia/css/background-color.html): Color del fondo del elemento.
+
+[background-image](https://librosweb.es/referencia/css/background-image.html): Permite especificar una imagen de fondo.
+
+[background-repeat](https://librosweb.es/referencia/css/background-repeat.html): Permite usar una imagen a modo de mosaico en diferentes modalidades.
+
+[box-shadow](https://www.desarrolloweb.com/articulos/sombras-css3-box-shadow.html): Crear un efecto de sombra para un elemento.
+
+4. Listas
+
+[list-style-image](https://librosweb.es/referencia/css/list-style-image.html): Usar la imagen especificada como viñeta para la lista.
+
+[list-style-type](https://librosweb.es/referencia/css/list-style-type.html): Diferentes estilos de viñetas y estilos de numeración para elementos de lista.
+
+5. Bordes
+
+[border](https://librosweb.es/referencia/css/border.html): Añade un borde a un elemento y establece algunas propiedades (grosor, estilo de línea, etc.)
+
+[border-color](https://librosweb.es/referencia/css/border-color.html): Color del borde.
+
+[border-style](https://librosweb.es/referencia/css/border-style.html): Diferentes estilos para el borde (sólido, puntos, etc.)
+
+[border-radius](https://www.w3schools.com/cssref/css3_pr_border-radius.asp): Permite crear esquinas redondeadas para un elemento.
